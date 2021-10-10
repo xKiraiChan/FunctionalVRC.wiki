@@ -10,3 +10,6 @@ Installation requires 3 steps:
 - Adding FunctionalVRC
   - Place into `VRChat/Mods`
 
+`FunctionalLoader` and `FunctionalVRC` will **not** be precompiled for you.
+
+You have to clone the repository and build it yourself, or take your chances with malware and get it from someone else that compiled it
