@@ -2,3 +2,4 @@
 
 - Flat UI
 - Remove QuickMenu advertisements
+- Flight (Bound to `F`)
