@@ -7,6 +7,7 @@ Installation requires 4 steps:
   - This disables MelonLoader's tyrannical integrity checks.
     - The F# compiler creates symbols with `@` in the name and those are not whitelisted.
   - Alternatively, you can use a modified `bootstrap.dll` or [FreedomLoader](https://freedom.rinlovesyou.com/FreedomLoader.zip)
+    - [See the benefits of FunctionalBypass over alternatives](https://github.com/xKiraiChan/FunctionalVRC/wiki/FunctionalBypass-Benefits).
 - Adding FunctionalLoader
   - Place into `VRChat/Plugins`
   - This automatically loads `FunctionalLib`
